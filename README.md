@@ -2,6 +2,8 @@
 
 Search employer career pages across 70 applicant tracking systems, including Workday, Greenhouse, Lever and Ashby. These examples use [Direct Job Watch on Apify](https://apify.com/arzuoz/direct-job-watch-v5?utm_source=github&utm_medium=referral&utm_campaign=job_search_guides). They preview counts and up to three sample listings without exporting paid rows.
 
+[Build a free preview](https://direct-job-watch.arzuoz.chatgpt.site/) · [n8n setup](https://direct-job-watch.arzuoz.chatgpt.site/n8n) · [AI agent setup](https://direct-job-watch.arzuoz.chatgpt.site/agents)
+
 [Ten ready-made searches](https://apify.com/arzuoz/direct-job-watch-v5/examples?utm_source=github&utm_medium=referral&utm_campaign=job_search_guides) · [API reference](https://apify.com/arzuoz/direct-job-watch-v5/api) · [Input fields](https://apify.com/arzuoz/direct-job-watch-v5/input-schema)
 
 ## Preview in under a minute
