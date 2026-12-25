@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Workday",
+    "input": {
+      "jobPlatform": "workday",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/search-workday-jobs-across-employer-career-sites?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Greenhouse",
+    "input": {
+      "jobPlatform": "greenhouse",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-greenhouse-jobs-with-direct-application-links?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Lever",
+    "input": {
+      "jobPlatform": "lever",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/search-lever-job-postings-by-company-and-title?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Ashby",
+    "input": {
+      "jobPlatform": "ashby",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-ashby-jobs-across-company-career-pages?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Remote jobs",
+    "input": {
+      "jobWorkplace": "remote",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-remote-jobs-across-70-ats-sources?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "High-paying jobs",
+    "input": {
+      "salaryFloor": 150000,
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-jobs-paying-at-least-150-000-a-year?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "AI and machine learning",
+    "input": {
+      "aiRoles": true,
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-ai-and-machine-learning-jobs-by-title?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Software engineering",
+    "input": {
+      "jobTitle": "software engineer",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/search-software-engineer-jobs-across-career-sites?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Last 24 hours",
+    "input": {
+      "days": 1,
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/find-new-jobs-posted-in-the-last-24-hours?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  },
+  {
+    "name": "Company hiring",
+    "input": {
+      "jobCompany": "Microsoft",
+      "exportJobs": false,
+      "maxItems": 3
+    },
+    "example": "https://apify.com/arzuoz/direct-job-watch-v5/examples/track-company-hiring-and-changes-to-job-postings?utm_source=agent&utm_medium=referral&utm_campaign=job_search_guides"
+  }
+]

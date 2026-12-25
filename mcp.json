@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "direct-job-watch": {
+      "url": "https://mcp.apify.com?tools=arzuoz/direct-job-watch-v5"
+    }
+  }
+}

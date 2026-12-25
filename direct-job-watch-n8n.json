@@ -1,0 +1,113 @@
+{
+  "name": "Preview employer jobs by title and country with Direct Job Watch and Apify",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "550b6966-f313-557b-a5ff-152518caf597",
+      "name": "Start job preview",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a4f1af34-eedd-59bb-ba85-097a7c49eea5",
+              "name": "jobTitle",
+              "value": "software engineer",
+              "type": "string"
+            },
+            {
+              "id": "c31b8b63-d225-5a43-9517-278b27da25a2",
+              "name": "jobCountry",
+              "value": "US",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "38b4f0ee-fea4-538d-a57b-c7831e34ae42",
+      "name": "Choose job title and country",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/actors/arzuoz~direct-job-watch-v5/run-sync?outputRecordKey=SUMMARY",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({jobTitle: $json.jobTitle.trim(), jobCountry: $json.jobCountry.trim().toUpperCase(), maxItems: 3, exportJobs: false}) }}",
+        "options": {
+          "timeout": 210000
+        }
+      },
+      "id": "2ef556b2-e5a6-5c57-b35c-c6c1902b98cc",
+      "name": "Preview jobs on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        530,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "width": 840,
+        "height": 280,
+        "color": 5,
+        "content": "## Preview employer jobs across 70 ATS sources\n1. Open **Choose job title and country** and edit the title and two-letter country code.\n2. In **Preview jobs on Apify**, select an n8n Header Auth credential named Authorization with value Bearer followed by a space and your Apify token. Keep secrets in n8n Credentials only.\n3. Execute manually. Read totalResults, asOf and samples in the final node. An empty samples array is valid.\nNo scheduler, notifications or paid job exports. [Search guide](https://direct-job-watch.arzuoz.chatgpt.site/n8n.html) · [Direct Job Watch](https://apify.com/arzuoz/direct-job-watch-v5?utm_source=n8n&utm_medium=referral&utm_campaign=job_search_guides)"
+      },
+      "id": "75968ddd-d747-597d-8172-89abf70d9ed2",
+      "name": "Setup guide",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -85,
+        -275
+      ]
+    }
+  ],
+  "connections": {
+    "Start job preview": {
+      "main": [
+        [
+          {
+            "node": "Choose job title and country",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Choose job title and country": {
+      "main": [
+        [
+          {
+            "node": "Preview jobs on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {}
+}
